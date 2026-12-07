@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://thrills.com.br/sitemap.xml

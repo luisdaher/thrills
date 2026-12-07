@@ -1,16 +1,65 @@
-<html lang="en">
+<!doctype html>
+<html lang="en" prefix="og: https://ogp.me/ns#">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Thrills &amp; The Chase</title>
+        <meta name="description" content="Thrills &amp; The Chase is a rock &amp; roll fourpiece based in São Paulo, Brazil.">
+        <link rel="canonical" href="https://thrills.com.br/">
+
+        <meta property="og:type" content="website">
+        <meta property="og:site_name" content="Thrills &amp; The Chase">
+        <meta property="og:title" content="Thrills &amp; The Chase | São Paulo Rock &amp; Roll Band">
+        <meta property="og:description" content="Thrills &amp; The Chase is a rock &amp; roll fourpiece based in São Paulo, Brazil.">
+        <meta property="og:url" content="https://thrills.com.br/">
+        <meta property="og:image" content="https://thrills.com.br/img/bandpic_02.jpg">
+        <meta property="og:image:type" content="image/jpeg">
+        <meta property="og:image:width" content="1200">
+        <meta property="og:image:height" content="1200">
+        <meta property="og:image:alt" content="Thrills &amp; The Chase band photo">
+        <meta name="twitter:card" content="summary">
+
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "WebSite",
+                    "@id": "https://thrills.com.br/#website",
+                    "url": "https://thrills.com.br/",
+                    "name": "Thrills & The Chase",
+                    "inLanguage": "en",
+                    "publisher": { "@id": "https://thrills.com.br/#band" }
+                },
+                {
+                    "@type": "MusicGroup",
+                    "@id": "https://thrills.com.br/#band",
+                    "name": "Thrills & The Chase",
+                    "url": "https://thrills.com.br/",
+                    "description": "A rock & roll band based in São Paulo, Brazil.",
+                    "genre": "Rock & roll",
+                    "image": "https://thrills.com.br/img/bandpic_02.jpg",
+                    "sameAs": [
+                        "https://thrillschase.bandcamp.com/",
+                        "https://www.youtube.com/@thrillsandthechase",
+                        "https://www.instagram.com/thrillsandthechase/",
+                        "https://open.spotify.com/artist/48mDUQPwjtxHJ66Q2mtQUB/",
+                        "https://music.apple.com/br/artist/thrills-the-chase/784205120"
+                    ]
+                }
+            ]
+        }
+        </script>
+
         <link rel="apple-touch-icon" sizes="180x180" href="img/favicon/apple-touch-icon.png">
         <link rel="icon" type="image/png" sizes="32x32" href="img/favicon/favicon-32x32.png">
         <link rel="icon" type="image/png" sizes="16x16" href="img/favicon/favicon-16x16.png">
+        <link rel="icon" type="image/png" sizes="192x192" href="img/favicon/android-chrome-192x192.png">
         <link rel="manifest" href="img/favicon/site.webmanifest">
         <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Josefin+Sans:300,700&display=swap">
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
         <link rel="stylesheet" href="./custom.css">
-        <script src="./custom.js"></script>
         <script src="https://kit.fontawesome.com/08d1e94317.js" crossorigin="anonymous"></script>
     </head>
     <body>
@@ -18,7 +67,7 @@
             <nav class="navbar navbar-expand-lg navbar-dark bg-dark-transparent">
                 <div class="container">
                     <a class="navbar-brand" href="#">
-                        <img src="./img/thrills-logo-h.png" alt="Logo" style="max-height: 32px;" class="d-inline-block align-text-top">
+                        <img src="./img/thrills-logo-h.png" alt="Thrills &amp; The Chase" style="max-height: 32px;" class="d-inline-block align-text-top">
                     </a>
                     <!-- Navbar contents go here -->
                     <div class="collapse navbar-collapse mx-3" id="navbarNav">
@@ -32,22 +81,22 @@
                         </ul>
                         <ul class="navbar-nav ms-auto">
                             <li class="nav-item mx-2">
-                                <a class="nav-link" href="https://www.youtube.com/@thrillsandthechase">
+                                <a class="nav-link" href="https://www.youtube.com/@thrillsandthechase" aria-label="YouTube">
                                     <i class="fa-brands fa-youtube"></i>
                                 </a>
                             </li>
                             <li class="nav-item mx-2">
-                                <a class="nav-link" href="https://www.instagram.com/thrillsandthechase/">
+                                <a class="nav-link" href="https://www.instagram.com/thrillsandthechase/" aria-label="Instagram">
                                     <i class="fa-brands fa-instagram"></i>
                                 </a>
                             </li>
                             <li class="nav-item mx-2">
-                                <a class="nav-link" href="http://thrillsandthechase.substack.com/">
+                                <a class="nav-link" href="http://thrillsandthechase.substack.com/" aria-label="Substack">
                                     <i class="fa-brands fa-substack"></i>
                                 </a>
                             </li>
                             <li class="nav-item mx-2">
-                                <a class="nav-link" href="https://lista.mercadolivre.com.br/_CustId_782276792?item_id=MLB5179743155&category_id=MLB31447&seller_id=782276792&client=recoview-selleritems&recos_listing=true#origin=upp&component=sellerData&typeSeller=classic">
+                                <a class="nav-link" aria-label="Store on Mercado Livre" href="https://lista.mercadolivre.com.br/_CustId_782276792?item_id=MLB5179743155&category_id=MLB31447&seller_id=782276792&client=recoview-selleritems&recos_listing=true#origin=upp&component=sellerData&typeSeller=classic">
                                     <i class="fa-solid fa-cart-arrow-down"></i>
                                 </a>
                             </li>
@@ -64,7 +113,9 @@
             <div class="container pb-5">
                 <div class="row">
                     <div class="col-12 col-sm-12 my-8 logo" style="display: flex;align-items: center;justify-content: center;">
-                        <img class="d-block mb-4" src="./img/thrills-logo.png" alt="" style="max-height: 420px;">
+                        <h1 class="m-0">
+                            <img class="d-block mb-4" src="./img/thrills-logo.png" alt="Thrills &amp; The Chase" style="max-height: 420px;">
+                        </h1>
                     </div>
                 </div>
                 <div class="row py-2">
@@ -81,23 +132,23 @@
                 <div class="row py-2">
                     <div class="col-12 text-center">
                         <br/>
-                        <h5 class="fw-bold">Available for Streaming:</h5>
-                        <a href="https://www.qobuz.com/us-en/interpreter/thrillsthechase-10003462011/3462011" class="btn-link mt-4 mx-1 text-decoration-none">
+                        <h2 class="h5 fw-bold text-reset">Available for Streaming:</h2>
+                        <a aria-label="Qobuz" href="https://www.qobuz.com/us-en/interpreter/thrillsthechase-10003462011/3462011" class="btn-link mt-4 mx-1 text-decoration-none">
                             <i class="fa-solid fa-record-vinyl" style="color: rgb(255, 143, 0);"></i>
                         </a>
-                        <a href="https://music.apple.com/br/artist/thrills-the-chase/784205120" class="btn-link mt-4 mx-1 text-decoration-none">
+                        <a aria-label="Apple Music" href="https://music.apple.com/br/artist/thrills-the-chase/784205120" class="btn-link mt-4 mx-1 text-decoration-none">
                             <i class="fa-brands fa-apple" style="color: rgb(255, 255, 255);"></i>
                         </a>
-                        <a href="https://www.amazon.com/music/player/artists/B00HC05H5E/thrills-the-chase" class="btn-link mt-4 mx-1 text-decoration-none">
+                        <a aria-label="Amazon Music" href="https://www.amazon.com/music/player/artists/B00HC05H5E/thrills-the-chase" class="btn-link mt-4 mx-1 text-decoration-none">
                             <i class="fa-brands fa-amazon" style="color: rgb(255, 255, 255);"></i>
                         </a>
-                        <a href="https://www.youtube.com/thrillschase/" class="btn-link mt-4 mx-1 text-decoration-none">
+                        <a aria-label="YouTube" href="https://www.youtube.com/thrillschase/" class="btn-link mt-4 mx-1 text-decoration-none">
                             <i class="fa-brands fa-youtube" style="color: rgb(255, 255, 255);"></i>
                         </a>
-                        <a href="https://www.deezer.com/artist/5568548?autoplay=true" class="btn-link mt-4 mx-1 text-decoration-none">
+                        <a aria-label="Deezer" href="https://www.deezer.com/artist/5568548?autoplay=true" class="btn-link mt-4 mx-1 text-decoration-none">
                             <i class="fa-brands fa-deezer" style="color: rgb(255, 255, 255);"></i>
                         </a>
-                        <a href="https://open.spotify.com/artist/48mDUQPwjtxHJ66Q2mtQUB/" class="btn-link mt-4 mx-1 text-decoration-none">
+                        <a aria-label="Spotify" href="https://open.spotify.com/artist/48mDUQPwjtxHJ66Q2mtQUB/" class="btn-link mt-4 mx-1 text-decoration-none">
                             <i class="fa-brands fa-spotify" style="color: rgb(255, 255, 255);"></i>
                         </a>
                     </div>
@@ -107,10 +158,10 @@
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-2 col-sm-4 my-8" >
-                            <img class="d-block mb-4 img-fluid" src="./img/bandpic_01.jpg" alt="" style="max-height: 420px;">
+                            <img class="d-block mb-4 img-fluid" src="./img/bandpic_01.jpg" alt="Thrills &amp; The Chase band photo" style="max-height: 420px;">
                         </div>
                         <div class="offset-1 col-lg-7">
-                            <h1 class="display-5 fw-bold text-right">Yet another band like no other band!</h1>
+                            <h2 class="display-5 fw-bold text-right">Yet another band like no other band!</h2>
 
                             <p class="lead mb-4 text-right">THRILLS &amp; THE CHASE is a rock &amp; roll fourpiece based in São Paulo, Brazil. They play songs from the 1960s written in the 1970s by people born in the 1980s as if we were still in the 1990s ever since they got together in the early 21st century.</p>
 
@@ -121,38 +172,38 @@
                     </div>
                 </section>
                 <section class="my-0 text-center discography-section">
-                    <h1 class="display-5 fw-bold">
+                    <h2 class="display-5 fw-bold">
                         <!-- img src="./img/side-ornament.png" alt="Ornament"  class="d-inline-block align-text-top mx-4 side-ornament" -->
                     Discography
                     <!-- img src="./img/side-ornament.png" alt="Ornament"  class="d-inline-block align-text-top mx-4 flipped side-ornament" -->
-                    </h1>
+                    </h2>
                     <div class="container my-5">
                         <div class="row">
                             <div class="col-lg-3 mx-auto">
                                 <div style="max-width: 275px;">
                                     <div style="left: 0; width: 100%; height: 0; position: relative; padding-bottom: 100%;">
-                                        <iframe src="https://bandcamp.com/EmbeddedPlayer/album=2216774173/size=large/bgcol=333333/linkcol=ffffff/minimal=true/transparent=true/" style="top: 0; left: 0; width: 100%; height: 100%; position: absolute; border: 0;" allowfullscreen scrolling="no"></iframe>
+                                        <iframe loading="lazy" title="Bandcamp album player" src="https://bandcamp.com/EmbeddedPlayer/album=2216774173/size=large/bgcol=333333/linkcol=ffffff/minimal=true/transparent=true/" style="top: 0; left: 0; width: 100%; height: 100%; position: absolute; border: 0;" allowfullscreen scrolling="no"></iframe>
                                     </div>
                                 </div>
                             </div>
                             <div class="col-lg-3 mx-auto">
                                 <div style="max-width: 275px;">
                                     <div style="left: 0; width: 100%; height: 0; position: relative; padding-bottom: 100%;">
-                                        <iframe src="https://bandcamp.com/EmbeddedPlayer/album=3578543842/size=large/bgcol=333333/linkcol=ffffff/minimal=true/transparent=true/" style="top: 0; left: 0; width: 100%; height: 100%; position: absolute; border: 0;" allowfullscreen scrolling="no"></iframe>
+                                        <iframe loading="lazy" title="Bandcamp album player" src="https://bandcamp.com/EmbeddedPlayer/album=3578543842/size=large/bgcol=333333/linkcol=ffffff/minimal=true/transparent=true/" style="top: 0; left: 0; width: 100%; height: 100%; position: absolute; border: 0;" allowfullscreen scrolling="no"></iframe>
                                     </div>
                                 </div>
                             </div>
                             <div class="col-lg-3 mx-auto">
                                 <div style="max-width: 275px;">
                                     <div style="left: 0; width: 100%; height: 0; position: relative; padding-bottom: 100%;">
-                                        <iframe src="https://bandcamp.com/EmbeddedPlayer/track=355163555/size=large/bgcol=333333/linkcol=ffffff/minimal=true/transparent=true/" style="top: 0; left: 0; width: 100%; height: 100%; position: absolute; border: 0;" allowfullscreen scrolling="no"></iframe>
+                                        <iframe loading="lazy" title="Bandcamp track player" src="https://bandcamp.com/EmbeddedPlayer/track=355163555/size=large/bgcol=333333/linkcol=ffffff/minimal=true/transparent=true/" style="top: 0; left: 0; width: 100%; height: 100%; position: absolute; border: 0;" allowfullscreen scrolling="no"></iframe>
                                     </div>
                                 </div>
                             </div>
                             <div class="col-lg-3 mx-auto">
                                 <div style="max-width: 275px;">
                                     <div style="left: 0; width: 100%; height: 0; position: relative; padding-bottom: 100%;">
-                                        <iframe src="https://bandcamp.com/EmbeddedPlayer/track=1661514562/size=large/bgcol=333333/linkcol=ffffff/minimal=true/transparent=true/" style="top: 0; left: 0; width: 100%; height: 100%; position: absolute; border: 0;" allowfullscreen scrolling="no"></iframe>
+                                        <iframe loading="lazy" title="Bandcamp track player" src="https://bandcamp.com/EmbeddedPlayer/track=1661514562/size=large/bgcol=333333/linkcol=ffffff/minimal=true/transparent=true/" style="top: 0; left: 0; width: 100%; height: 100%; position: absolute; border: 0;" allowfullscreen scrolling="no"></iframe>
                                     </div>
                                 </div>
                             </div>
@@ -160,26 +211,26 @@
                     </div>
                 </section>
                 <section class="my-0 text-center video-section">
-                    <h1 class="display-5 fw-bold">
+                    <h2 class="display-5 fw-bold">
                         <!-- img src="./img/side-ornament.png" alt="Ornament"  class="d-inline-block align-text-top mx-4 side-ornament" -->
                     Featured Videos
                     <!-- img src="./img/side-ornament.png" alt="Ornament"  class="d-inline-block align-text-top mx-4 flipped side-ornament" -->
-                    </h1>
+                    </h2>
                     <div class="container my-5">
                         <div class="row">
                             <div class="col-lg-4 mx-auto">
                                 <div class="ratio ratio-16x9 mb-4">
-                                    <iframe src="https://www.youtube.com/embed/FZFuFcJzZ20" title="YouTube video" allowfullscreen></iframe>
+                                    <iframe loading="lazy" src="https://www.youtube.com/embed/FZFuFcJzZ20" title="YouTube video" allowfullscreen></iframe>
                                 </div>
                             </div>
                             <div class="col-lg-4 mx-auto">
                                 <div class="ratio ratio-16x9 mb-4">
-                                    <iframe src="https://www.youtube.com/embed/xDnQMs6ZesU" title="YouTube video" allowfullscreen></iframe>
+                                    <iframe loading="lazy" src="https://www.youtube.com/embed/xDnQMs6ZesU" title="YouTube video" allowfullscreen></iframe>
                                 </div>
                             </div>
                             <div class="col-lg-4 mx-auto">
                                 <div class="ratio ratio-16x9 mb-4">
-                                    <iframe src="https://www.youtube.com/embed/rjT_p4qcCkA" title="YouTube video" allowfullscreen></iframe>
+                                    <iframe loading="lazy" src="https://www.youtube.com/embed/rjT_p4qcCkA" title="YouTube video" allowfullscreen></iframe>
                                 </div>
                             </div>
                         </div>
